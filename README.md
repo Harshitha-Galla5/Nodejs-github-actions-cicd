@@ -80,13 +80,11 @@ Response:
 ![Architecture Diagram](screenshots/architecture-diagram.png)
 
 
-```
-
 ---
 
 ## GitHub Actions Workflow
 
-The workflow is triggered automatically whenever code is pushed to the main branch.
+The workflow is triggered automatically whenever code is pushed to the `main` branch.
 
 ### CI Stage
 
@@ -116,30 +114,31 @@ The Docker image was optimized using:
 
 ## Local Setup
 
-Clone Repository
+### Clone Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Harshitha-Galla5/Nodejs-github-actions-cicd.git
 cd devops-health-dashboard
 ```
 
-Install Dependencies
+### Install Dependencies
 
 ```bash
 npm install
 ```
 
-Start Application
+### Start Application
 
 ```bash
 npm start
 ```
 
-Run Tests
+### Run Tests
 
 ```bash
 npm test
 ```
+
 
 ---
 
